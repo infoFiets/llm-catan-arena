@@ -1,0 +1,26 @@
+[project]
+name = "llm-catan-arena"
+version = "0.1.0"
+description = "Benchmarking platform for LLM models competing in Settlers of Catan"
+requires-python = ">=3.13"
+dependencies = [
+    "anthropic>=0.30.0",
+    "catanatron>=0.6.0",
+    "jupyter>=1.0.0",
+    "llm-game-utils",
+    "matplotlib>=3.7.0",
+    "pandas>=2.0.0",
+    "plotly>=5.14.0",
+    "python-dotenv>=1.0.0",
+    "pyyaml>=6.0",
+    "seaborn>=0.12.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=7.0",
+    "pytest-asyncio>=0.21",
+]
+
+[tool.uv.sources]
+llm-game-utils = { path = "../llm-game-utils", editable = true }
